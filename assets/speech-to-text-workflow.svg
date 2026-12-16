@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="330" viewBox="0 0 1100 330" role="img" aria-labelledby="title desc">
+<title id="title">Speech to Text workflow</title><desc id="desc">Audio is recorded from a microphone, saved as WAV, transcribed with Google Speech Recognition, and printed as text. Text can optionally be converted to speech with gTTS.</desc>
+<defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0f9d58"/><stop offset="1" stop-color="#087443"/></linearGradient></defs>
+<rect width="1100" height="330" rx="24" fill="#101b17"/>
+<text x="50" y="48" fill="#fff" font-family="Arial,sans-serif" font-size="23" font-weight="700">SPEECH RECOGNITION PIPELINE</text>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<g><rect x="45" y="95" width="190" height="105" rx="15" fill="#1e332a" stroke="#42c985" stroke-width="2"/><text x="140" y="138" fill="#fff" font-size="17" font-weight="700">Microphone</text><text x="140" y="164" fill="#b7d8c6" font-size="13">Live audio input</text></g>
+<g><rect x="305" y="95" width="190" height="105" rx="15" fill="#1e332a" stroke="#42c985" stroke-width="2"/><text x="400" y="138" fill="#fff" font-size="17" font-weight="700">PyAudio + WAV</text><text x="400" y="164" fill="#b7d8c6" font-size="13">Record and save audio</text></g>
+<g><rect x="565" y="95" width="190" height="105" rx="15" fill="#1e332a" stroke="#42c985" stroke-width="2"/><text x="660" y="138" fill="#fff" font-size="17" font-weight="700">SpeechRecognition</text><text x="660" y="164" fill="#b7d8c6" font-size="13">Send audio for recognition</text></g>
+<g><rect x="825" y="95" width="230" height="105" rx="15" fill="url(#g)"/><text x="940" y="138" fill="#fff" font-size="17" font-weight="700">Recognized text</text><text x="940" y="164" fill="#e2fff0" font-size="13">Google Speech API</text></g>
+<g stroke="#70dca5" stroke-width="3" fill="none"><path d="M235 147 H295 M285 139 L295 147 L285 155"/><path d="M495 147 H555 M545 139 L555 147 L545 155"/><path d="M755 147 H815 M805 139 L815 147 L805 155"/></g>
+<rect x="305" y="240" width="450" height="55" rx="12" fill="#1e332a" stroke="#42c985" stroke-dasharray="6 5"/>
+<text x="530" y="263" fill="#fff" font-size="15" font-weight="700">Optional: gTTS text-to-speech</text><text x="530" y="282" fill="#b7d8c6" font-size="12">Convert text back into generated audio</text>
+</g></svg>
