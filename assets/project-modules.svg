@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="390" viewBox="0 0 1000 390" role="img" aria-labelledby="title desc">
+<title id="title">Project modules</title><desc id="desc">The project contains convert.py for recording and speech recognition, text_speech.py for text to speech, bot.py as a Telegram integration scaffold, and requirements.txt for dependencies.</desc>
+<rect width="1000" height="390" rx="24" fill="#101b17"/>
+<text x="48" y="52" fill="#fff" font-family="Arial,sans-serif" font-size="24" font-weight="700">PROJECT MODULES</text>
+<g font-family="Arial,sans-serif">
+<rect x="55" y="100" width="400" height="105" rx="15" fill="#1e332a" stroke="#42c985" stroke-width="2"/>
+<text x="82" y="139" fill="#79e3ac" font-size="19" font-weight="700">convert.py</text><text x="82" y="169" fill="#d2e8db" font-size="15">Records microphone audio and runs speech recognition.</text>
+<rect x="545" y="100" width="400" height="105" rx="15" fill="#1e332a" stroke="#42c985" stroke-width="2"/>
+<text x="572" y="139" fill="#79e3ac" font-size="19" font-weight="700">text_speech.py</text><text x="572" y="169" fill="#d2e8db" font-size="15">Uses gTTS to synthesize speech from text.</text>
+<rect x="55" y="250" width="400" height="90" rx="15" fill="#1e332a" stroke="#42c985" stroke-width="2"/>
+<text x="82" y="286" fill="#79e3ac" font-size="19" font-weight="700">bot.py</text><text x="82" y="314" fill="#d2e8db" font-size="15">Telegram bot integration scaffold.</text>
+<rect x="545" y="250" width="400" height="90" rx="15" fill="#1e332a" stroke="#42c985" stroke-width="2"/>
+<text x="572" y="286" fill="#79e3ac" font-size="19" font-weight="700">requirements.txt</text><text x="572" y="314" fill="#d2e8db" font-size="15">Python dependencies and pinned versions.</text>
+<path d="M455 153 H535 M525 145 L535 153 L525 161 M455 295 H535 M525 287 L535 295 L525 303" stroke="#70dca5" stroke-width="3" fill="none"/>
+</g></svg>
